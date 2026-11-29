@@ -10,7 +10,7 @@
 
 <!-- loc-start -->
 <p align="center">
-  <img src="./assets/code-telemetry.svg" width="100%" alt="Codebase Telemetry: 911,227 total lines of code written — Python (292,725), Typescript & Js (284,902), Swift (85,659), Rust & Tauri (66,244), C, Sql & Native (46,238)" />
+  <img src="./assets/code-telemetry.svg" width="100%" alt="Codebase Telemetry: 911,231 total lines of code written — Python (292,276), Typescript & Js (246,225), Swift (85,659), Rust & Tauri (65,952), C, Sql & Native (46,223)" />
 </p>
 <!-- loc-end -->
 
