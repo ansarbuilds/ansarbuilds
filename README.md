@@ -10,13 +10,13 @@
 
 <!-- loc-start -->
 <p align="center">
-  <img src="./assets/code-telemetry.svg" width="100%" alt="Codebase Telemetry: 911,231 total lines of code written — Python (292,276), Typescript & Js (246,225), Swift (85,659), Rust & Tauri (65,952), C, Sql & Native (46,223)" />
+  <img src="./assets/code-telemetry.svg" width="100%" alt="Codebase Telemetry: 911,509 total lines of code written — Python (292,406), Typescript & Js (246,254), Swift (85,661), Rust & Tauri (66,027), C, Sql & Native (46,229)" />
 </p>
 <!-- loc-end -->
 
 <!-- hours-start -->
 <p align="center">
-  <img src="./assets/build-hours.svg" width="100%" alt="Build hours: about 350+ hours spent building on GitHub since Nov 2023, across 157 work sessions on 103 days, estimated from commit times." />
+  <img src="./assets/build-hours.svg" width="100%" alt="Build hours: about 350+ hours spent building on GitHub since Nov 2023, across 158 work sessions on 104 days, estimated from commit times." />
 </p>
 <!-- hours-end -->
 
