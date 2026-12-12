@@ -16,7 +16,7 @@
 
 <!-- hours-start -->
 <p align="center">
-  <img src="./assets/build-hours.svg" width="100%" alt="Build hours: about 350+ hours spent building on GitHub since Jul 2025, across 164 work sessions on 103 days, estimated from commit times." />
+  <img src="./assets/build-hours.svg" width="100%" alt="Build hours: about 350+ hours spent building on GitHub since Jul 2025, across 165 work sessions on 103 days, estimated from commit times." />
 </p>
 <!-- hours-end -->
 
